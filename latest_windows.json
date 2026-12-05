@@ -1,5 +1,1 @@
-{
-  "version": "2.70",
-  "notes": "スリープ中にエラーが発生する場合がある問題を修正。その他、軽微な不具合を修正。",
-  "downloadUrl": "https://rikyatan.github.io/abema-comment-viewer-rt/#download"
-}
+{"architecture":"x64","channel":"stable","downloadUrl":"https://rikyatan.github.io/abema-comment-viewer-rt/#download","expiresAt":"2027-06-03T06:37:54Z","inventorySha256":"034d872e4c5d5ae5ba583bb901a2a327237c647ebc712e70b62cf48002c2e71c","keyId":"rsa3072-d288bcb530751d645eb5d29b984af02a","minUpdaterVersion":1,"notes":"ABEMA Comment Viewer RT 3.00（Windows）\n\n・署名付き配布ファイルによる自動更新に対応しました。確認・ダウンロード後、利用者が「更新して再起動」を選択すると更新します。\n・更新中の進捗表示、直前版のバックアップ、更新失敗時の復旧処理を整備しました。\n・更新中も進捗ウィンドウが応答するよう改善しました。\n・画面表示、長いコメントの最大3行表示、登録名の省略表示、一部絵文字の表示を改善しました。\n\n2.70など署名付き管理一覧のない旧版からは、3.00のZIPを使って手動で導入してください。保存先の設定と利用者データは従来形式を維持します。\n","packageFormat":"standalone-zip-v1","packageSize":61119580,"packageUrl":"https://github.com/rikyatan/abema-comment-viewer-rt/releases/download/v3.00/ABEMA_Comment_Viewer_RT_3.00_Windows_x64.zip","productId":"abema-comment-viewer-rt-windows","publishedAt":"2026-12-05T06:37:54Z","releaseSequence":1,"schemaVersion":1,"sha256":"36b54ca492333e92488d21a77d696fd217b9c9f200b26ff9debf1f94e574f9a2","version":"3.00"}
